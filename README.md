@@ -3,7 +3,7 @@
 Page d'accueil des petits jeux de plateau jouables dans le navigateur : https://mkowalsk.github.io/jeux/
 
 - [Cabotage](https://mkowalsk.github.io/cabotage/) : compétitif, draft de cartes et majorités sur un archipel marchand.
-- [Gloups](https://mkowalsk.github.io/gloups/) : coopératif, une station spatiale envahie ; la carte que personne ne prend, ce sont les Gloups qui la jouent.
+- [Gloups](https://mkowalsk.github.io/gloups/) : coopératif, un vaisseau spatial envahi ; la carte que personne ne prend, ce sont les Gloups qui la jouent.
 - [Katanas](https://mkowalsk.github.io/katanas/) : coopératif aux dés, des héros à katanas contre zombies et aliens.
 
 Pour ajouter un jeu : un bloc `<article class="game">` de plus dans `index.html`.
