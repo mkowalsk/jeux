@@ -6,7 +6,7 @@ Page d'accueil des petits jeux de plateau jouables dans le navigateur : https://
 - [Gloups](https://mkowalsk.github.io/gloups/) : coopératif, un vaisseau spatial envahi ; la carte que personne ne prend, ce sont les Gloups qui la jouent.
 - [Katanas](https://mkowalsk.github.io/katanas/) : coopératif aux dés, des héros à katanas contre zombies et aliens.
 - [Cubopolis](https://mkowalsk.github.io/cubopolis/) : solo, casse-tête de construction et de gestion ; placer et empiler des cubes pour loger ses habitants.
-- [Après nous le déluge](https://mkowalsk.github.io/deluge/) : compétitif, satire politique ; draft de cartes, élections et gouvernement d'un pays partagé.
+- [No Alternative](https://mkowalsk.github.io/no-alternative/) : compétitif, satire politique ; draft de cartes, élections et gouvernement d'un pays partagé.
 
 Pour ajouter un jeu : un bloc `<article class="game">` de plus dans `index.html`.
 
